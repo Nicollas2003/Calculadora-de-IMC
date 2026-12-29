@@ -4,7 +4,39 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Calculadora de IMC</title>
-    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/style.css" />
   </head>
-  <body></body>
+  <body>
+    <div class="container">
+      <section class="calc">
+        <h3>Saúde e bem-estar</h3>
+        <h1>Calculadora de IMC</h1>
+        <p>
+          Informe sua altura e seu peso para descobrir seu índice de massa
+          corporal.
+        </p>
+        <div class="calc-inputs">
+          <div class="altura-input">
+            <label>Altura (cm)</label>
+            <input type="number" />
+          </div>
+          <div class="altura-input">
+            <label>Peso (kg)</label>
+            <input type="number" />
+          </div>
+        </div>
+        <div class="btns">
+          <button id="btn-enviar">Calcular IMC</button>
+          <button id="btn-limpar">Limpar</button>
+        </div>
+      </section>
+
+      <section class="resultado">
+        <h3>Seu resultado</h3>
+        <span>--,-</span>
+        <span></span>
+        <p>Preencha sua altura e peso corretamente par ver seu resultado.</p>
+      </section>
+    </div>
+  </body>
 </html>
