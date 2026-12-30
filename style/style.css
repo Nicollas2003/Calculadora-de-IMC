@@ -27,7 +27,7 @@ body {
   align-items: center;
   justify-content: center;
   font-family: "Poppins";
-  background: radial-gradient(circle at center, #e3efed 0%, #c5dad7 100%);
+  background: linear-gradient(135deg, var(--bg-light), var(--bg-dark));
 }
 
 /* Container */
@@ -157,7 +157,7 @@ input[type="number"]::-webkit-inner-spin-button {
 
 .resultado .imc-final {
   font-size: 6em;
-  color: var(--accent);
+  color: var(--placeholder);
 }
 
 .escala {
