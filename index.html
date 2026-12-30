@@ -9,18 +9,20 @@
   <body>
     <div class="container">
       <section class="calc">
-        <h3>Saúde e bem-estar</h3>
-        <h1>Calculadora de IMC</h1>
-        <p>
-          Informe sua altura e seu peso para descobrir seu índice de massa
-          corporal.
-        </p>
+        <div class="calc-titlos">
+          <h3>Saúde e bem-estar</h3>
+          <h1>Calculadora de IMC</h1>
+          <p>
+            Informe sua altura e seu peso para descobrir seu índice de massa
+            corporal.
+          </p>
+        </div>
         <div class="calc-inputs">
           <div class="altura-input">
             <label>Altura (cm)</label>
             <input type="number" />
           </div>
-          <div class="altura-input">
+          <div class="peso-input">
             <label>Peso (kg)</label>
             <input type="number" />
           </div>
@@ -33,8 +35,14 @@
 
       <section class="resultado">
         <h3>Seu resultado</h3>
-        <span>--,-</span>
-        <span></span>
+        <span class="imc-final">--,-</span>
+        <div class="escala">
+          <span class="abaixo"></span>
+          <span class="normal"></span>
+          <span class="sobrepeso"></span>
+          <span class="obesidade"></span>
+          <span class="marcador"></span>
+        </div>
         <p>Preencha sua altura e peso corretamente par ver seu resultado.</p>
       </section>
     </div>
